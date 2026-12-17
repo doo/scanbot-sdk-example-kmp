@@ -24,7 +24,7 @@ fun startRtuMrzScanner(
         )
 
         actionBar.flipCameraButton.visible = false
-        actionBar.flashButton.activeForegroundColor = ScanbotColor("#C8193C")
+        actionBar.torchButton.activeForegroundColor = ScanbotColor("#C8193C")
         scannerConfiguration.incompleteResultHandling = MrzIncompleteResultHandling.ACCEPT
     }
     // Configure other parameters as needed.
