@@ -6,9 +6,9 @@ import io.scanbot.sdk.kmp.ui_v2.vin.configuration.VinScannerScreenConfiguration
 
 fun vinActionBarConfiguration(): VinScannerScreenConfiguration {
     return VinScannerScreenConfiguration().apply {
-        actionBar.flashButton.visible = true
-        actionBar.flashButton.backgroundColor = ScanbotColor("#C8193C")
-        actionBar.flashButton.foregroundColor = ScanbotColor("#FFFFFF")
+        actionBar.torchButton.visible = true
+        actionBar.torchButton.backgroundColor = ScanbotColor("#C8193C")
+        actionBar.torchButton.foregroundColor = ScanbotColor("#FFFFFF")
 
         actionBar.zoomButton.visible = true
         actionBar.zoomButton.backgroundColor = ScanbotColor("#C8193C")

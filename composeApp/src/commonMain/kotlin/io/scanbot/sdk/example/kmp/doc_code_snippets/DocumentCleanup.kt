@@ -28,9 +28,6 @@ fun startDocumentCleanupScreen(
         // The maximum number of undo/redo operations that can be performed. Make it smaller to save up memory.
         cleanup.engineConfiguration.maxUndoRedoStackSize = 4
 
-        // Downscales the stroke area to this value in pixels (width x height) to speed up the cleanup process. The smaller the value the faster but the quality will be lower too.
-        cleanup.engineConfiguration.maxCleanupResolution = 1_200_000
-
         // Customize the top bar.
         cleanup.topBarBackButton.text = "Cancel"
         cleanup.topBarConfirmButton.text = "Done"
@@ -47,6 +44,7 @@ fun startDocumentCleanupScreen(
         cleanup.toolbar.strokeSizeSlider.visible = true
         cleanup.toolbar.strokeSizeSlider.minStrokeSize = 1
         cleanup.toolbar.strokeSizeSlider.maxStrokeSize = 50
+        cleanup.toolbar.strokeSizeSlider.initialStrokeSize = 24
         cleanup.toolbar.strokeSizeSlider.title.text = "Brush size"
 
         // Optional: show an introduction screen the first time the user opens cleanup.

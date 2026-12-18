@@ -53,16 +53,11 @@ Our pricing model is simple: Unlimited document scanning for a flat annual licen
 
 Besides Kotlin Multiplatform, the Scanbot SDK is also available on most common cross-platform environments, such as React Native, Flutter, or .NET MAUI: 
 
-* [Android](https://github.com/doo/scanbot-sdk-example-android) (native)
-* [iOS](https://github.com/doo/scanbot-sdk-example-ios) (native)
-* [JavaScript](https://github.com/doo/scanbot-sdk-example-web)
-* [Flutter](https://github.com/doo/scanbot-sdk-example-flutter)
-* [Capacitor & Ionic (Angular)](https://github.com/doo/scanbot-sdk-example-capacitor-ionic)
-* [Capacitor & Ionic (React)](https://github.com/doo/scanbot-sdk-example-ionic-react)
-* [Capacitor & Ionic (Vue.js)](https://github.com/doo/scanbot-sdk-example-ionic-vuejs)
-* [Cordova & Ionic](https://github.com/doo/scanbot-sdk-example-ionic) 
-* [.NET MAUI](https://github.com/doo/scanbot-sdk-maui-example)
+* [Android (native)](https://github.com/doo/scanbot-sdk-example-android)
+* [iOS (native)](https://github.com/doo/scanbot-sdk-example-ios)
+* [JavaScript (web)](https://github.com/doo/scanbot-sdk-example-web)
 * [React Native](https://github.com/doo/scanbot-sdk-example-react-native)
-* [Xamarin](https://github.com/doo/scanbot-sdk-example-xamarin) & [Xamarin.Forms](https://github.com/doo/scanbot-sdk-example-xamarin-forms)
-* [Windows](https://github.com/doo/scanbot-barcode-scanner-sdk-example-windows)
+* [Flutter](https://github.com/doo/scanbot-sdk-example-flutter)
+* [Capacitor & Ionic](https://github.com/doo/scanbot-sdk-example-capacitor-ionic)
+* [.NET MAUI](https://github.com/doo/scanbot-sdk-maui-example)
 * [Linux](https://github.com/doo/scanbot-sdk-example-linux)
